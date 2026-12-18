@@ -1,0 +1,8 @@
+icd_code,icd_version,long_title,nb_patients
+42731,9,Atrial fibrillation,18
+I4891,10,Unspecified atrial fibrillation,13
+I480,10,Paroxysmal atrial fibrillation,5
+I4892,10,Unspecified atrial flutter,3
+42732,9,Atrial flutter,2
+I482,10,Chronic atrial fibrillation,2
+I481,10,Persistent atrial fibrillation,2

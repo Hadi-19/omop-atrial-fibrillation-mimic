@@ -1,0 +1,6 @@
+drug,code_rxnorm,concept_id,concept_name,classe
+Warfarin,11289,1310149,warfarin,anticoagulant oral (AVK)
+Apixaban,1364430,43013024,apixaban,anticoagulant oral direct
+Rivaroxaban,1114195,40241331,rivaroxaban,anticoagulant oral direct
+Dabigatran Etexilate,1037042,40228152,dabigatran etexilate,anticoagulant oral direct
+Amiodarone,703,1309944,amiodarone,antiarythmique

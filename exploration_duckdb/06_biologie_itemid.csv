@@ -1,0 +1,19 @@
+itemid,label,fluid,category,nb_mesures
+51067,24 hr Creatinine,Urine,Chemistry,2
+51070,"Albumin/Creatinine, Urine",Urine,Chemistry,23
+50912,Creatinine,Blood,Chemistry,3003
+51080,Creatinine Clearance,Urine,Chemistry,1
+50841,"Creatinine, Ascites",Ascites,Chemistry,2
+51052,"Creatinine, Pleural",Pleural,Chemistry,1
+51081,"Creatinine, Serum",Urine,Chemistry,1
+51082,"Creatinine, Urine",Urine,Chemistry,106
+52024,"Creatinine, Whole Blood",Blood,Blood Gas,5
+51237,INR(PT),Blood,Hematology,1481
+50965,Parathyroid Hormone,Blood,Chemistry,13
+50971,Potassium,Blood,Chemistry,3022
+51097,"Potassium, Urine",Urine,Chemistry,53
+50822,"Potassium, Whole Blood",Blood,Blood Gas,302
+51099,Protein/Creatinine Ratio,Urine,Chemistry,15
+50992,Thyroid Peroxidase Antibodies,Blood,Chemistry,2
+50993,Thyroid Stimulating Hormone,Blood,Chemistry,120
+51106,Urine Creatinine,Urine,Chemistry,1

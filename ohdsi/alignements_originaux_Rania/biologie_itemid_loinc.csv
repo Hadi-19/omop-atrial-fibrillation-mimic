@@ -1,0 +1,5 @@
+itemid,libelle_source,unite_source,code_loinc,concept_id,concept_name,type_correspondance
+51237,INR(PT),,6301-6,3022217,INR in Platelet poor plasma by Coagulation assay,ambigue
+50971,Potassium,mEq/L,2823-3,3023103,Potassium [Moles/volume] in Serum or Plasma,equivalente
+50912,Creatinine,mg/dL,2160-0,3016723,Creatinine [Mass/volume] in Serum or Plasma,equivalente
+50993,Thyroid Stimulating Hormone,uIU/mL,3016-3,3019762,Thyrotropin [Units/volume] in Serum or Plasma,equivalente

@@ -1,0 +1,11 @@
+# Données sources MIMIC-IV et base générée
+mimic-iv-clinical-database-demo-2.2/
+*.csv.gz
+*.duckdb
+*.duckdb.wal
+
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+.DS_Store

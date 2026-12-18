@@ -1,0 +1,8 @@
+icd_code,icd_version,code_athena,libelle_source,concept_id,concept_name,vocabulary_id
+42731,9,427.31,Atrial fibrillation,313217,Atrial fibrillation,SNOMED
+I4891,10,I48.91,Unspecified atrial fibrillation,313217,Atrial fibrillation,SNOMED
+I480,10,I48.0,Paroxysmal atrial fibrillation,4154290,Paroxysmal atrial fibrillation,SNOMED
+I481,10,I48.1,Persistent atrial fibrillation,4232697,Persistent atrial fibrillation,SNOMED
+I482,10,I48.2,Chronic atrial fibrillation,4141360,Chronic atrial fibrillation,SNOMED
+42732,9,427.32,Atrial flutter,314665,Atrial flutter,SNOMED
+I4892,10,I48.92,Unspecified atrial flutter,314665,Atrial flutter,SNOMED
